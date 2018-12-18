@@ -20,3 +20,10 @@ example:
 5. run the docker-compose command:
 `docker-compose build && docker-compose up -d`
 The -d flag is optional for daemon mode so you don't get the output, omit if you want to see what is happening.
+
+6. You can find the swagger documentation at:
+- proxy -> localhost:8080/swagger
+- users -> localhost:4242/swagger
+- movies -> localhost:4243/swagger
+
+7. Most endpoints in the proxy need a Bearer token please check the wiki documentation here: for more info
