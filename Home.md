@@ -1,3 +1,3 @@
 Welcome to the testautomation_workshop wiki!
 
-![Schematic overview](https://github.com/joerivrij/testautomation_workshop/blob/master/testautomation_intake.png)
+You can find a description of each component in the pages as well as install instructions.
