@@ -26,4 +26,6 @@ The -d flag is optional for daemon mode so you don't get the output, omit if you
 - users -> localhost:4242/swagger
 - movies -> localhost:4243/swagger
 
-7. Most endpoints in the proxy need a Bearer token please check the wiki documentation here: for more info
+7. Most endpoints in the proxy need a Bearer token please check the wiki documentation here:
+[proxy api](https://github.com/joerivrij/testautomation_workshop/wiki/3.-Proxyapi)
+ for more info
