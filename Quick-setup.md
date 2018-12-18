@@ -1,0 +1,22 @@
+# Setup
+
+1. clone this github project:
+`git clone git@github.com:joerivrij/testautomation_workshop.git`
+
+2. Check you have docker running
+`docker --version`
+example output:
+Docker version 18.09.0, build 4d60db4
+
+3. Check you have docker-compose
+`docker-compose --version`
+example output:
+docker-compose version 1.23.2, build 1110ad0
+
+4. cd to the root of the workshop folder
+example:
+`cd ~/projects/testautomation_workshop`
+
+5. run the docker-compose command:
+`docker-compose build && docker-compose up -d`
+The -d flag is optional for daemon mode so you don't get the output, omit if you want to see what is happening.
