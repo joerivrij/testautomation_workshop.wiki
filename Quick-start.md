@@ -16,10 +16,12 @@ docker-compose version 1.23.2, build 1110ad0
 4. cd to the root of the workshop folder
 example:
 `cd ~/projects/testautomation_workshop`
+NOTE: for windows this path would be different! For example: C:\Users\joerivrij\PROJECTROOT
 
 5. run the docker-compose command:
 `docker-compose build && docker-compose up -d`
 The -d flag is optional for daemon mode so you don't get the output, omit if you want to see what is happening.
+NOTE: in windows these commands can not be chained so you have to run docker-compose build and after docker-compose up -d
 
 6. You can find the swagger documentation at:
 - proxy -> localhost:8080/swagger
